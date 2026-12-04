@@ -1,6 +1,6 @@
 cask "dicty" do
-  version "1.1.15"
-  sha256 "4a4fdbcfda5d847028f838832e5685643d924cc956b461f83a41983765a50257"
+  version "1.1.16"
+  sha256 "79e2f3a6fcb071f0f7185227130f9ae90379fa2578cfb8675d0a1a4cd0bfedab"
 
   url "https://github.com/dicty-io/dicty/releases/download/v#{version}/Dicty.dmg"
   name "Dicty"
